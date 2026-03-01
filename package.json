@@ -1,0 +1,24 @@
+{
+  "name": "ascii-vid",
+  "version": "1.0.0",
+  "description": "High-performance terminal ASCII video player with YouTube support",
+  "type": "module",
+  "bin": {
+    "ascii-vid": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --enable-source-maps dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "ffmpeg-static": "^5.2.0",
+    "ytdlp-nodejs": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
